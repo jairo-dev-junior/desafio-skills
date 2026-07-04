@@ -1,0 +1,14 @@
+GET http://localhost:3000/health
+
+###
+GET http://localhost:3000/courses
+
+###
+POST http://localhost:3000/checkout
+Content-Type: application/json
+
+{
+  "userId": 1,
+  "courseId": 1,
+  "coupon": "POS10"
+}
